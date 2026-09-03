@@ -1,0 +1,20 @@
+class restaurant_class {
+    public static void main(String[] args) {
+        System.out.println("Name: Kiki's");
+        System.out.println("Wait Time: 15-30 min");
+        System.out.println("Rating: 9 (out of 10)");
+        System.out.println("Price: $20 - $30");
+        System.out.println("Hours Open:");
+        System.out.println("MO 11am - 10pm");
+        System.out.println("TU 11am - 10pm");
+        System.out.println("WE Closed");
+        System.out.println("TH 11am - 10pm");
+        System.out.println("FR 11am - 10pm");
+        System.out.println("SA 2pm - 12am");
+        System.out.println("SU 2pm - 12am");
+        System.out.println("Menu - Japanese");
+        System.out.println("Specialty - Ramen");
+        System.out.println("Location - Aurora, Colorado");
+        System.out.println("Est - 2004");
+    }
+}
