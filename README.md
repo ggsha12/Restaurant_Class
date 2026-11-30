@@ -1,35 +1,9 @@
-# Restaurant Class
+This project asks for info about a restaurant, turns it into an object, and stores it in an arraylist
 
-## Requirements:
+The main method uses a scanner so that it can recieve user input
 
-Name: Kiki's
+The getters and setters are so that I can access the info stored in the private variables
 
-Wait Time: 15-30 min
+The arraylist holds the restaurant objects and can change sizes when the user adds more info
 
-Rating: 4.5 (out of 5)
-
-Price: $20 - $30
-
-Hours Open:
-
-MO 11am - 10pm
-
-TU 11am - 10pm
-
-WE Closed
-
-TH 11am - 10pm
-
-FR 11am - 10pm
-
-SA 2pm - 12am
-
-SU 2pm - 12am
-
-Menu - Japanese
-
-Specialty - Ramen
-
-Location - Aurora, Colorado
-
-Est - 2004
+The tostring method returns the info as a string, which makes it readable
